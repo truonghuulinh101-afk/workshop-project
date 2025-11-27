@@ -1,0 +1,3 @@
+pandas>=1.5.0
+# You can add other dependencies used by your project below
+# e.g. numpy>=1.25.0

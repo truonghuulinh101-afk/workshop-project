@@ -1,0 +1,17 @@
+# Sample pip.ini (Windows) or pip.conf (Linux/macOS)
+# Copy this file to `%APPDATA%\pip\pip.ini` on Windows or `~/.config/pip/pip.conf` on Linux/macOS
+
+[global]
+# If your organization intercepts HTTPS, add trusted-host entries (less secure):
+trusted-host =
+    pypi.org
+    files.pythonhosted.org
+
+# If your organization uses an internal SSL certificate, point to a PEM file with the CA chain:
+# cert = C:\path\to\your\company-ca.pem
+
+# If you need to use an HTTP(S) proxy:
+# proxy = http://proxy.example.com:3128
+
+# Advanced: configure find-links to an internal index mirror
+# index-url = https://internal-package-index.example/simple
